@@ -98,6 +98,7 @@
 | [Cloudflare Pages](https://pages.cloudflare.com) | Hosting estático + Workers | ✅ |
 | [Replit](https://replit.com) | IDE en la nube | ✅ |
 | [CodeSandbox](https://codesandbox.io) | Prototipos web instantáneos | ✅ |
+| [Kliv](https://kliv.dev/es) | Crea apps web describiéndolas, con base de datos, login, pagos y hosting | ✅ limitado |
 
 ## 📈 Marketing y SEO
 
