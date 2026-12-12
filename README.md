@@ -36,6 +36,7 @@
 | [Hugging Face](https://huggingface.co) | Modelos open source, datasets, Spaces | ✅ |
 | [Ollama](https://ollama.com) | Corre modelos de IA **local** (Llama, Qwen, Mistral) | ✅ 100% gratis |
 | [LM Studio](https://lmstudio.ai) | Chat local con modelos open source | ✅ |
+| [Contador de tokens de Kunavo](https://kunavo.com/es/tools/token-counter) | Cuenta los tokens de un texto en el navegador | ✅ Gratis, sin registro |
 
 ## 🎬 Video
 
