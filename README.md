@@ -109,6 +109,7 @@
 | [Ahrefs Free Tools](https://ahrefs.com/free-seo-tools) | Auditoría SEO básica | ✅ |
 | [AnswerThePublic](https://answerthepublic.com) | Preguntas que hace la gente | ✅ limitado |
 | [Ubersuggest](https://neilpatel.com/ubersuggest) | Keywords e ideas SEO | ✅ limitado |
+| [Sofia](https://www.sofia-post.com/en) | Redactar y programar publicaciones desde WhatsApp | ✅ 4 al mes por red |
 
 ## ☁️ Almacenamiento
 
